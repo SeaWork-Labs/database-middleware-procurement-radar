@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "数据库与中间件招投标商机雷达"
+display_name_en: "Database and Middleware Procurement Radar"
+short_description: "查询数据库、中间件许可、升级迁移、实施部署及维保支持商机"
+description: "查询数据库与中间件招采线索，按明确产品与专业服务证据区分直接命中、待核验候选与纯应用开发、硬件、操作系统虚拟化、数据平台及泛安全噪声；默认全国近30天第1页，分析默认近6个月有限样本。"
+default_prompt: "使用 $database-middleware-procurement-radar 查询数据库与中间件商机，并保留产品版本、许可口径、部署架构、迁移升级和原厂支持的核验状态。"
+examples_zh:
+  - "查全国近30天数据库与中间件采购项目，先看第1页。"
+  - "查江苏国产数据库、消息中间件升级和原厂维保商机。"
+  - "分析近6个月数据库与中间件中标线索，说明样本和金额口径。"
+examples_en:
+  - "Find nationwide database and middleware procurements from the past 30 days, starting with page one."
+  - "Find domestic database, message middleware upgrade and OEM support opportunities in Jiangsu."
+  - "Analyze six months of database and middleware awards and state the sample and amount basis."
+interface:
+  display_name: "数据库与中间件招投标商机雷达"
+  short_description: "查询数据库、中间件许可、升级迁移、实施部署及维保支持商机"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $database-middleware-procurement-radar 查询数据库与中间件商机。"
